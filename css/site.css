@@ -173,6 +173,13 @@ footer { font-size: .9rem; color: var(--muted); padding: 2rem 0 3rem; }
 .consent input { width: 1.25rem; height: 1.25rem; margin: .2rem 0 0; accent-color: var(--pink); }
 .signup .button { border: 0; cursor: pointer; font-family: inherit; justify-self: start; }
 .signup .note { margin: 0; font-size: .9rem; color: var(--muted); }
+/* After a successful sign-up (set by js/signup.js) only the confirmation box stays visible */
+.signup.done > :not(.signup-status) { display: none; }
+.signup.done .signup-status { display: grid; grid-template-columns: auto 1fr; gap: .9rem; align-items: center; padding: 1.25rem 1.5rem;
+  border: 3px solid var(--green); border-radius: var(--radius); background: #ebfbee; color: var(--ink); font-size: 1.2rem; line-height: 1.45; }
+.signup.done .signup-status::before { content: "\2713"; content: "\2713" / ""; display: grid; place-items: center; width: 2.5rem; height: 2.5rem;
+  border-radius: 50%; background: var(--green); color: #fff; font-size: 1.5rem; }
+.signup.done .signup-status:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
 
 /* Footer links and legal pages */
 .legal-links { display: flex; flex-wrap: wrap; gap: .25rem .75rem; }
