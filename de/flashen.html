@@ -22,7 +22,7 @@
 <main class="wrap legal">
 <h1>Firmware aufspielen</h1>
 <p class="lead">So spielen Sie die Firmware des PlotBot auf sein ESP32-Board, direkt aus dem Browser. Ein Programm brauchen Sie dafür nicht zu installieren. Das Aufspielen übernimmt das ESP Launchpad, eine Webseite von Espressif, dem Hersteller des ESP32-Chips. Danach steuern Sie den PlotBot mit dem Handy, und spätere Updates spielen Sie über seine Handyseite auf.</p>
-<p>Firmware-Version <span class="firmware-version">0.30.1</span></p>
+<p>Firmware-Version <span class="firmware-version">0.32.0</span></p>
 
 <h2>Das brauchen Sie</h2>
 <ul>
@@ -46,6 +46,20 @@
   <p>Der Link führt zum ESP Launchpad auf <code>espressif.github.io</code>. Diese Seite gehört Espressif, nicht uns. Sie lädt die Firmware von unserer Webseite und schickt sie über das Kabel ans Board. Was das für Ihre Daten heißt, steht in der <a href="datenschutz.html#launchpad">Datenschutzerklärung</a>.</p>
 </div>
 
+<!-- pruefsummen:anfang -->
+<h2>Mit den Prüfsummen erkennen Sie veränderte Dateien</h2>
+<p>Das Launchpad spielt diese vier Dateien der Firmware 0.32.0 auf. Wer sie selbst herunterlädt, etwa für das Aufspielen über die Konsole, kann sie mit den Prüfsummen vergleichen: unter Linux mit <code>sha256sum firmware.bin</code>, unter macOS mit <code>shasum -a 256 firmware.bin</code> und unter Windows mit <code>certutil -hashfile firmware.bin SHA256</code>.</p>
+<table class="specs checksums">
+<thead><tr><th>Datei</th><th>Adresse</th><th>Größe (Bytes)</th><th>SHA-256</th></tr></thead>
+<tbody>
+<tr><td><a href="../firmware/bootloader.bin"><code>bootloader.bin</code></a></td><td><code>0x1000</code></td><td>17536</td><td><code>3d234a7471f67b013686dabd4dee7c1fa915c9928463616a94bc9297acf1abf8</code></td></tr>
+<tr><td><a href="../firmware/partitions.bin"><code>partitions.bin</code></a></td><td><code>0x8000</code></td><td>3072</td><td><code>148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1</code></td></tr>
+<tr><td><a href="../firmware/boot_app0.bin"><code>boot_app0.bin</code></a></td><td><code>0xe000</code></td><td>8192</td><td><code>f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0</code></td></tr>
+<tr><td><a href="../firmware/firmware.bin"><code>firmware.bin</code></a></td><td><code>0x10000</code></td><td>1185632</td><td><code>67d3d952bbb549b875131d0f8c1f9bcdddecc7b72a0efe2d83ea8cf36d86afd9</code></td></tr>
+</tbody>
+</table>
+<!-- pruefsummen:ende -->
+
 <h2>Das Launchpad löscht das Board jedes Mal</h2>
 <p>Das Launchpad löscht vor dem Aufspielen den ganzen Speicher des Boards. Beim ersten Mal stört das nicht. Ist der PlotBot schon eingerichtet, gehen dabei seine Kalibrierung und seine Einstellungen verloren. Spielen Sie Updates deshalb über die Handyseite des PlotBot auf: Dort bleibt beides erhalten.</p>
 
@@ -60,7 +74,7 @@
 </main>
 <footer>
   <div class="wrap">
-    <p>PlotBot-Kit – Webseite Version <span class="version">0.17.1</span> · <a href="./">Zur PlotBot-Seite</a></p>
+    <p>PlotBot-Kit – Webseite Version <span class="version">0.18.0</span> · <a href="./">Zur PlotBot-Seite</a></p>
     <p class="legal-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="mailto:ralf.d.mueller+plotbot@gmail.com?subject=PlotBot%3A%20R%C3%BCckmeldung">Rückmeldung schicken</a></p>
   </div>
 </footer>
