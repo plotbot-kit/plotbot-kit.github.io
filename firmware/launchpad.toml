@@ -10,9 +10,9 @@ multipart = true
 chip = "esp32"
 
 # Launchpad shows this name above its "Connect Your Device" button.
-supported_apps = ["PlotBot 0.30.1"]
+supported_apps = ["PlotBot 0.32.0"]
 
-["PlotBot 0.30.1"]
+["PlotBot 0.32.0"]
 icon = "https://plotbot-kit.github.io/img/blume.svg"
 console_baudrate = 115200
 image.esp32.parts = [

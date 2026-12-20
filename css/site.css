@@ -192,3 +192,6 @@ footer { font-size: .9rem; color: var(--muted); padding: 2rem 0 3rem; }
 .flash-box p { margin: .5rem 0 0; }
 .flash-box .flash-warn { margin: 0 0 .9rem; }
 .flash-steps li { margin-bottom: .5rem; }
+.checksums code { overflow-wrap: anywhere; font-size: .85rem; }
+.checksums th { width: auto; }
+.checksums th:first-child, .checksums td:first-child { white-space: nowrap; }

@@ -22,7 +22,7 @@
 <main class="wrap legal">
 <h1>Flash the firmware</h1>
 <p class="lead">Here's how to load PlotBot's firmware onto its ESP32 board, straight from your browser. You don't need to install any software for this. The flashing is done by ESP Launchpad, a web page run by Espressif, the company that makes the ESP32 chip. After that, you control PlotBot from your phone, and later updates go through its phone page.</p>
-<p>Firmware version <span class="firmware-version">0.30.1</span></p>
+<p>Firmware version <span class="firmware-version">0.32.0</span></p>
 
 <h2>What you need</h2>
 <ul>
@@ -46,6 +46,20 @@
   <p>The link takes you to ESP Launchpad on <code>espressif.github.io</code>. That page belongs to Espressif, not to us. It downloads the firmware from our website and sends it over the cable to the board. Our <a href="privacy.html#launchpad">privacy policy</a> explains what that means for your data.</p>
 </div>
 
+<!-- pruefsummen:anfang -->
+<h2>Checksums show whether a file has changed</h2>
+<p>Launchpad flashes these four files of firmware 0.32.0. If you download them yourself, for example to flash from the command line, compare them with the checksums: run <code>sha256sum firmware.bin</code> on Linux, <code>shasum -a 256 firmware.bin</code> on macOS, or <code>certutil -hashfile firmware.bin SHA256</code> on Windows.</p>
+<table class="specs checksums">
+<thead><tr><th>File</th><th>Address</th><th>Size (bytes)</th><th>SHA-256</th></tr></thead>
+<tbody>
+<tr><td><a href="../firmware/bootloader.bin"><code>bootloader.bin</code></a></td><td><code>0x1000</code></td><td>17536</td><td><code>3d234a7471f67b013686dabd4dee7c1fa915c9928463616a94bc9297acf1abf8</code></td></tr>
+<tr><td><a href="../firmware/partitions.bin"><code>partitions.bin</code></a></td><td><code>0x8000</code></td><td>3072</td><td><code>148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1</code></td></tr>
+<tr><td><a href="../firmware/boot_app0.bin"><code>boot_app0.bin</code></a></td><td><code>0xe000</code></td><td>8192</td><td><code>f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0</code></td></tr>
+<tr><td><a href="../firmware/firmware.bin"><code>firmware.bin</code></a></td><td><code>0x10000</code></td><td>1185632</td><td><code>67d3d952bbb549b875131d0f8c1f9bcdddecc7b72a0efe2d83ea8cf36d86afd9</code></td></tr>
+</tbody>
+</table>
+<!-- pruefsummen:ende -->
+
 <h2>Launchpad erases the board every time</h2>
 <p>Before it writes the firmware, Launchpad erases the board's entire memory. The first time, that doesn't matter. If PlotBot is already set up, though, erasing wipes its calibration and its settings. So install updates from PlotBot's phone page instead: that keeps both.</p>
 
@@ -60,7 +74,7 @@
 </main>
 <footer>
   <div class="wrap">
-    <p>PlotBot-Kit – website version <span class="version">0.17.1</span> · <a href="./">Back to the PlotBot page</a></p>
+    <p>PlotBot-Kit – website version <span class="version">0.18.0</span> · <a href="./">Back to the PlotBot page</a></p>
     <p class="legal-links"><a href="imprint.html">Imprint</a><a href="privacy.html">Privacy</a><a href="mailto:ralf.d.mueller+plotbot@gmail.com?subject=PlotBot%3A%20Feedback">Send feedback</a></p>
   </div>
 </footer>
