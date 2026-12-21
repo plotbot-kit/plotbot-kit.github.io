@@ -1,2 +1,3 @@
 .tmp/
 media/*.mp4
+!media/bauanleitung-3d.mp4

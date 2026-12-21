@@ -81,6 +81,24 @@
       </a>
     </div>
     <p class="film-note" id="film-note">Starting the video loads it from YouTube (Google). Google then sees your IP address, among other things. More in the <a href="privacy.html#youtube">privacy policy</a>. You can also <a href="https://youtu.be/0bYeE9UlEwY">watch it on YouTube itself</a>.</p>
+    <div class="fotos">
+      <figure>
+        <picture>
+          <source srcset="../img/foto-plotbot-oben.webp" type="image/webp">
+          <img src="../img/foto-plotbot-oben.jpg" width="1000" height="562" loading="lazy"
+               alt="Photo from above: a printed grey PlotBot on a cutting mat, with the breadboard, ESP32, drivers and colourful wires on the left and a sheet of paper under the arms on the right.">
+        </picture>
+        <figcaption>A real PlotBot, fully built and wired, photographed from above.</figcaption>
+      </figure>
+      <figure>
+        <picture>
+          <source srcset="../img/foto-tannenbaum.webp" type="image/webp">
+          <img src="../img/foto-tannenbaum.jpg" width="600" height="748" loading="lazy"
+               alt="Photo from above: PlotBot's pen holder over a sheet of paper with a Christmas tree drawn in black pen, complete with star and baubles.">
+        </picture>
+        <figcaption>A real PlotBot drew this Christmas tree.</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -228,7 +246,17 @@
       <li><h3>Instructor edition</h3><p>For schools, clubs and makerspaces: plan, print, let the kids build and run the course. Includes demo ideas and common misconceptions.</p></li>
     </ul>
     <h3 class="gap">Also in the PlotBot-Kit</h3>
-    <p>The print files (STL and 3MF), the ready-to-flash ESP32 firmware, its source code and the program that makes the QR sticker.</p>
+    <p>The print files (STL and 3MF), the ready-to-flash ESP32 firmware, its source code and a small program that prints a sticker for your robot. The sticker has two QR codes: the first connects your phone to the robot's Wi-Fi, the second opens its control page.</p>
+    <h3 class="gap">The building guide in 3D</h3>
+    <figure class="kit-video">
+      <video muted loop playsinline autoplay preload="none" poster="../media/bauanleitung-3d.jpg" width="1280" height="720"
+             aria-label="Clip from the 3D building guide: the head plate with motors and upper arms drops between the two brackets, the model turns, then the next steps follow.">
+        <source src="../media/bauanleitung-3d.webm" type="video/webm">
+        <source src="../media/bauanleitung-3d.mp4" type="video/mp4">
+      </video>
+      <figcaption>From the 3D building guide: the head plate goes in between the brackets.</figcaption>
+    </figure>
+    <p>Alongside the book, the kit includes a building guide you click through: about 60 steps, each with a 3D model you can spin with your mouse or finger. Each new part slides into place, and if you like, a voice reads out the step. You pick your board at the start, and the guide shows the wiring for that board. It runs in your browser and works offline. For now, the guide is in German only.</p>
     <div class="cta">
       <a class="button" href="https://leanpub.com/plotbot">Get the book on Leanpub</a>
       <span class="price">The parts kit is coming. <a href="#newsletter">We'll email you</a> when it's ready.</span>
@@ -242,7 +270,7 @@
     <div class="faq">
       <details>
         <summary>Do I need a 3D printer?</summary>
-        <p>Yes. You print PlotBot's parts yourself, in PLA and without supports, on a printer with a 220 × 220 mm bed. On a course, the instructors do the printing and the kids build and code.</p>
+        <p>Yes. You print PlotBot's parts yourself, in PLA and without supports, on a printer with a 220 × 220 mm bed. On a course, the instructors do the printing and the kids build and code. No printer? Use a 3D printing service instead: upload the print files from the kit and the finished parts come in the mail. Choose PLA.</p>
       </details>
       <details>
         <summary>What age is PlotBot for?</summary>
@@ -305,7 +333,7 @@
 
 <footer>
   <div class="wrap">
-    <p>PlotBot-Kit – website version <span class="version">0.18.5</span>. The pictures of the robot are 3D models, not photos, and the video is a 3D animation too. The four drawings come from PlotBot's example programs, the phone picture is a screenshot of its control page, and the diagram comes from the kinematics simulator.
+    <p>PlotBot-Kit – website version <span class="version">0.18.6</span>. The two photos below the video show a real PlotBot. The other pictures of the robot are 3D models, and the video is a 3D animation too. The four drawings come from PlotBot's example programs, the phone picture is a screenshot of its control page, and the diagram comes from the kinematics simulator.
       · <a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsche Version</a></p>
     <p class="legal-links"><a href="imprint.html">Imprint</a><a href="privacy.html">Privacy</a><a href="mailto:ralf.d.mueller+plotbot@gmail.com?subject=PlotBot%3A%20Feedback">Send feedback</a></p>
   </div>
