@@ -81,6 +81,24 @@
       </a>
     </div>
     <p class="film-note" id="film-hinweis">Wenn Sie den Film starten, lädt ihn Ihr Browser von YouTube (Google). Dabei erfährt Google unter anderem Ihre IP-Adresse. Mehr dazu in der <a href="datenschutz.html#youtube">Datenschutzerklärung</a>. Sie können den Film auch <a href="https://youtu.be/JmEut_4dexs">direkt bei YouTube ansehen</a>.</p>
+    <div class="fotos">
+      <figure>
+        <picture>
+          <source srcset="../img/foto-plotbot-oben.webp" type="image/webp">
+          <img src="../img/foto-plotbot-oben.jpg" width="1000" height="562" loading="lazy"
+               alt="Foto von oben: ein gedruckter PlotBot in Grau auf einer Schneidematte, links daneben die Steckplatine mit ESP32, Treibern und bunten Kabeln, rechts das Blatt Papier unter den Armen.">
+        </picture>
+        <figcaption>Ein echter PlotBot, fertig gebaut und verkabelt, von oben fotografiert.</figcaption>
+      </figure>
+      <figure>
+        <picture>
+          <source srcset="../img/foto-tannenbaum.webp" type="image/webp">
+          <img src="../img/foto-tannenbaum.jpg" width="600" height="748" loading="lazy"
+               alt="Foto von oben: Der Stifthalter des PlotBot über einem Blatt Papier, darauf ein mit schwarzem Stift gezeichneter Tannenbaum mit Stern und Kugeln.">
+        </picture>
+        <figcaption>Ein echter PlotBot hat diesen Tannenbaum gezeichnet.</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -228,7 +246,17 @@
       <li><h3>Für die Kursleitung</h3><p>Für Schule, AG und Makerspace: planen, drucken, Kinder bauen lassen, den Kurs führen. Mit Vorführideen und den Missverständnissen, die Kindern am häufigsten unterlaufen.</p></li>
     </ul>
     <h3 class="gap">Außerdem im PlotBot-Kit</h3>
-    <p>Die Druckdateien (STL und 3MF), die fertige Firmware für den ESP32, den Quellcode der Firmware und das Programm für den QR-Aufkleber.</p>
+    <p>Die Druckdateien (STL und 3MF), die fertige Firmware für den ESP32, den Quellcode der Firmware und ein kleines Programm, das einen Aufkleber für Ihren Roboter druckt. Darauf stehen zwei QR-Codes: Der erste verbindet das Handy mit dem WLAN des Roboters, der zweite öffnet seine Steuerseite.</p>
+    <h3 class="gap">Die Bauanleitung in 3D</h3>
+    <figure class="kit-video">
+      <video muted loop playsinline autoplay preload="none" poster="../media/bauanleitung-3d.jpg" width="1280" height="720"
+             aria-label="Ausschnitt aus der 3D-Bauanleitung: Die Kopfplatte mit Motoren und Oberarmen senkt sich zwischen die beiden Böcke, das Modell dreht sich, dann folgen die nächsten Schritte.">
+        <source src="../media/bauanleitung-3d.webm" type="video/webm">
+        <source src="../media/bauanleitung-3d.mp4" type="video/mp4">
+      </video>
+      <figcaption>Aus der 3D-Bauanleitung: Die Kopfplatte wird zwischen die Böcke gesetzt.</figcaption>
+    </figure>
+    <p>Neben dem Buch liegt dem Kit eine Bauanleitung zum Durchklicken bei: rund 60 Schritte, jeder mit einem 3D-Modell, das Sie mit der Maus oder dem Finger drehen können. Das neue Teil fährt an seinen Platz, und auf Wunsch liest eine Stimme den Text zu jedem Schritt vor. Am Anfang wählen Sie Ihr Board, danach zeigt die Anleitung genau dessen Verdrahtung. Sie läuft im Browser und braucht kein Internet.</p>
     <div class="cta">
       <a class="button" href="https://leanpub.com/plotbot">Zum Buch bei Leanpub</a>
       <span class="price">Das Teileset folgt. <a href="#newsletter">Wir schreiben Ihnen</a>, sobald es so weit ist.</span>
@@ -242,7 +270,7 @@
     <div class="faq">
       <details>
         <summary>Brauche ich einen 3D-Drucker?</summary>
-        <p>Ja. Die Teile des PlotBot drucken Sie selbst, aus PLA und ohne Stützen. Der Drucker braucht ein Druckbett von 220 × 220 mm. Anders ist es in einem Kurs: Dort druckt die Kursleitung, und die Kinder bauen und programmieren.</p>
+        <p>Ja, oder Sie lassen drucken. Die Teile des PlotBot drucken Sie selbst, aus PLA und ohne Stützen. Der Drucker braucht ein Druckbett von 220 × 220 mm. Anders ist es in einem Kurs: Dort druckt die Kursleitung, und die Kinder bauen und programmieren. Ohne eigenen Drucker können Sie die Teile bei einem 3D-Druckdienst drucken lassen: Sie laden die Druckdateien aus dem Kit hoch und bekommen die fertigen Teile per Post. Wählen Sie PLA.</p>
       </details>
       <details>
         <summary>Ab welchem Alter ist der PlotBot geeignet?</summary>
@@ -301,7 +329,7 @@
 
 <footer>
   <div class="wrap">
-    <p>PlotBot-Kit – Webseite Version <span class="version">0.18.5</span>. Die Bilder des Roboters sind 3D-Modelle, keine Fotos; auch der Film ist eine 3D-Animation. Die vier Motive stammen aus den Beispielprogrammen des PlotBot, das Handybild ist ein Bildschirmfoto seiner Steuerseite, das Diagramm kommt aus dem Kinematik-Simulator.
+    <p>PlotBot-Kit – Webseite Version <span class="version">0.18.6</span>. Die beiden Fotos unter dem Film zeigen einen echten PlotBot. Die übrigen Bilder des Roboters sind 3D-Modelle; auch der Film ist eine 3D-Animation. Die vier Motive stammen aus den Beispielprogrammen des PlotBot, das Handybild ist ein Bildschirmfoto seiner Steuerseite, das Diagramm kommt aus dem Kinematik-Simulator.
       · <a href="../en/" hreflang="en" lang="en" data-lang="en">English version</a></p>
     <p class="legal-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="mailto:ralf.d.mueller+plotbot@gmail.com?subject=PlotBot%3A%20R%C3%BCckmeldung">Rückmeldung schicken</a></p>
   </div>
