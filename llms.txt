@@ -19,7 +19,7 @@
 ## The kit (PlotBot-Kit)
 - Book title (provisional): "PlotBot – Build your own drawing robot" / "PlotBot – Bau dir deinen Zeichenroboter"
 - Editions: Build it yourself (families, hobbyists), Student edition (courses where trainers prepare parts), Trainer edition (schools, clubs, makerspaces)
-- Downloads: STL and 3MF print files, ESP32 firmware, firmware source project, QR sticker program
+- Downloads: STL and 3MF print files, ESP32 firmware, firmware source project
 - Availability: not yet on sale. Sign up on the German or English page to get an email when the book and the kit are available.
 
 ## Pages
